@@ -1,5 +1,5 @@
-# Florez-Post1-U10
-## Laboratorio: CUDA Benchmark CPU vs GPU
+# Florez-Post1-U11
+## Laboratorio: Benchmarking CPU vs GPU con CUDA
 ### Arquitectura de Computadores 
 **Estudiante:** Yelitz Florez
 
