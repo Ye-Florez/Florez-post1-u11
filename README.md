@@ -102,9 +102,6 @@ GPU: Tesla T4 — Compute Capability: 7.5
 ### Captura — Benchmark extendido
 ![Checkpoint 1b](capturas/check1_2.png)
  
-### Captura
-![Checkpoint 1](capturas/check1_vectorAdd.png)
- 
 ---
  
 ## Checkpoint 2 — Multiplicación de Matrices (matMul)
